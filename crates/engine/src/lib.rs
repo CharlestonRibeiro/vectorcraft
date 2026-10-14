@@ -1554,6 +1554,12 @@ impl Session {
     // ---------- interactions (live drags) ----------
 
     pub fn begin_interaction(&mut self, label: &str) -> Result<()> {
+        // Typing in progress is kept as its own step first: joining it, the new interaction would
+        // preview from the document before the typing and drop it (#1950: a colour picked while
+        // typing brought back the placeholder text).
+        if label != "Typing" && cmd::typing_in_progress(self) {
+            cmd::settle_interaction(self)?;
+        }
         let st = self.doc_mut()?;
         if st.interaction.is_some() {
             return Ok(());
