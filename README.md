@@ -1,362 +1,350 @@
-<p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
-</p>
-
-
 <h1 align="center">VectorCraft</h1>
 
 <p align="center">
-  <b>Vector illustration; an open-source, clean-room reimplementation of Adobe Illustrator, rebuilt in pure Rust.</b>
+  <b>Ilustração vetorial: uma reimplementação clean-room e de código aberto do Adobe Illustrator, refeita em Rust puro.</b>
 </p>
 
 <p align="center">
-  A fast, open-source, clean-room take on the Adobe Illustrator workflow. It runs natively on
-  macOS, Windows, Linux and FreeBSD, and in the browser via WebAssembly. Built by the ArtCraft team.
+  Uma versão rápida, de código aberto e clean-room do fluxo de trabalho do Adobe Illustrator. Roda nativamente no
+  macOS, Windows, Linux e FreeBSD, e no navegador via WebAssembly. Feito pela equipe ArtCraft.
 </p>
 
 <p align="center">
-  <img alt="Status: in active development" src="https://img.shields.io/badge/status-in%20active%20development-e8573f">
-  <img alt="Written in pure Rust" src="https://img.shields.io/badge/pure-Rust-b83a24?logo=rust&logoColor=white">
-  <img alt="Runs on macOS, Windows, Linux, FreeBSD and the web" src="https://img.shields.io/badge/runs%20on-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20FreeBSD%20%C2%B7%20Web-555555">
-  <img alt="MCP server for agents" src="https://img.shields.io/badge/agents-MCP%20server-555555">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-555555">
+  <img alt="Status: em desenvolvimento ativo" src="https://img.shields.io/badge/status-in%20active%20development-e8573f">
+  <img alt="Escrito em Rust puro" src="https://img.shields.io/badge/pure-Rust-b83a24?logo=rust&logoColor=white">
+  <img alt="Roda no macOS, Windows, Linux, FreeBSD e na web" src="https://img.shields.io/badge/runs%20on-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20FreeBSD%20%C2%B7%20Web-555555">
+  <img alt="Servidor MCP para agentes" src="https://img.shields.io/badge/agents-MCP%20server-555555">
+  <img alt="Licença: MIT OU Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-555555">
 </p>
 
-<p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
-</p>
+> [!NOTE]
+> **Cópia privada** de [storytold/vectorcraft](https://github.com/storytold/vectorcraft), com o README traduzido para o português. O projeto original é mantido pela equipe ArtCraft.
 
 <p align="center">
-  <a href="https://getartcraft.com/apps/vectorcraft"><b>VectorCraft on getartcraft.com</b></a> ·
+  <a href="https://getartcraft.com/apps/vectorcraft"><b>VectorCraft no getartcraft.com</b></a> ·
   <a href="https://getartcraft.com/">ArtCraft</a> ·
-  <a href="https://getartcraft.com/apps">All Crafting Apps</a>
+  <a href="https://getartcraft.com/apps">Todos os Crafting Apps</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/shot-1-neon.png" alt="VectorCraft editing the Neon Drive poster: the title is selected, the Appearance panel shows the settings of its live Outer Glow, and the Properties panel shows its character settings" width="100%">
-  <br><sub><b>Neon Drive</b>: a Pathfinder-cut sun, live Outer Glow on the type and grid, and clipping masks · <code>examples/neon-drive.vectorcraft</code></sub>
+  <img src="docs/images/shot-1-neon.png" alt="VectorCraft editando o pôster Neon Drive: o título está selecionado, o painel Aparência mostra as configurações do Brilho Externo ao vivo e o painel Propriedades mostra as configurações de caractere" width="100%">
+  <br><sub><b>Neon Drive</b>: um sol recortado com Pathfinder, Brilho Externo ao vivo no texto e na grade, e máscaras de recorte · <code>examples/neon-drive.vectorcraft</code></sub>
 </p>
 
 > [!NOTE]
-> **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-> games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
+> **A ArtCraft é uma comunidade de artistas de todos os tipos.** Digital, generativa, música,
+> games &mdash; se você cria coisas, você é um de nós. **[Venha dar um oi no Discord](https://discord.gg/artcraft).**
 
 <p align="center">
-  <a href="#a-look-around">A look around</a> ·
-  <a href="#made-in-vectorcraft">Made in VectorCraft</a> ·
-  <a href="#why-vectorcraft">Why VectorCraft</a> ·
-  <a href="#quick-start">Quick start</a> ·
+  <a href="#um-passeio">Um passeio</a> ·
+  <a href="#feito-no-vectorcraft">Feito no VectorCraft</a> ·
+  <a href="#por-que-o-vectorcraft">Por que o VectorCraft</a> ·
+  <a href="#início-rápido">Início rápido</a> ·
   <a href="#status">Status</a> ·
   <a href="#downloads">Downloads</a> ·
-  <a href="#the-crafting-apps">The Crafting Apps</a> ·
-  <a href="#license-and-credits">License</a>
+  <a href="#os-crafting-apps">Os Crafting Apps</a> ·
+  <a href="#licença-e-créditos">Licença</a>
 </p>
 
-## A look around
+## Um passeio
 
 <table>
 <tr>
 <td width="50%" valign="top">
-  <img src="docs/images/shot-2-ribbons.png" alt="Three live blend ribbons clipped to the artboard, one selected with its key paths showing; the Layers panel lists the clip group, the blends and the selected blend's two key paths" width="100%">
-  <p align="center"><sub><b>Live Blends and Layers</b>: editable key paths, smooth colour, every object a row</sub></p>
+  <img src="docs/images/shot-2-ribbons.png" alt="Três fitas de mesclagem ao vivo recortadas pela prancheta, uma selecionada mostrando seus demarcadores-chave; o painel Camadas lista o grupo de recorte, as mesclagens e os dois demarcadores-chave da mesclagem selecionada" width="100%">
+  <p align="center"><sub><b>Mesclagens ao vivo e Camadas</b>: demarcadores-chave editáveis, cor suave, cada objeto uma linha</sub></p>
 </td>
 <td width="50%" valign="top">
-  <img src="docs/images/shot-4-bezier.png" alt="Direct Selection tool showing anchor points and Bézier handles on a crescent built with Pathfinder, with the contextual task bar below it" width="100%">
-  <p align="center"><sub><b>Pen and Direct Selection</b>: real Bézier anchors and handles, plus a contextual task bar</sub></p>
+  <img src="docs/images/shot-4-bezier.png" alt="Ferramenta Seleção Direta mostrando pontos de ancoragem e alças de Bézier em uma lua crescente feita com Pathfinder, com a barra de tarefas contextual abaixo" width="100%">
+  <p align="center"><sub><b>Caneta e Seleção Direta</b>: âncoras e alças de Bézier de verdade, mais uma barra de tarefas contextual</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img src="docs/images/shot-5-perspective.png" alt="Two lit building facades drawn on the left and right planes of a two-point perspective grid at sunset, with the Perspective Selection tool and the Plane Switching Widget" width="100%">
-  <p align="center"><sub><b>Perspective Grid</b>: art attached to its planes stays editable in perspective · <code>examples/perspective-city.vectorcraft</code></sub></p>
+  <img src="docs/images/shot-5-perspective.png" alt="Duas fachadas de prédios iluminadas desenhadas nos planos esquerdo e direito de uma grade de perspectiva de dois pontos ao pôr do sol, com a ferramenta Seleção de Perspectiva e o widget de troca de plano" width="100%">
+  <p align="center"><sub><b>Grade de Perspectiva</b>: a arte presa aos planos continua editável em perspectiva · <code>examples/perspective-city.vectorcraft</code></sub></p>
 </td>
 <td width="50%" valign="top">
-  <img src="docs/images/shot-3-sheet.png" alt="Four artboards in the light UI theme: Pathfinder, Gradient Mesh, radial Repeat and Envelope Distort" width="100%">
-  <p align="center"><sub><b>Multiple artboards, light theme</b>: Pathfinder · Gradient Mesh · live radial Repeat · Envelope Distort · <code>examples/feature-sheet.vectorcraft</code></sub></p>
+  <img src="docs/images/shot-3-sheet.png" alt="Quatro pranchetas no tema claro: Pathfinder, Malha de Gradiente, Repetição radial e Distorção de Envelope" width="100%">
+  <p align="center"><sub><b>Várias pranchetas, tema claro</b>: Pathfinder · Malha de Gradiente · Repetição radial ao vivo · Distorção de Envelope · <code>examples/feature-sheet.vectorcraft</code></sub></p>
 </td>
 </tr>
 </table>
 
-## Made in VectorCraft
+## Feito no VectorCraft
 
-Every piece below was built entirely through VectorCraft's command API, the same one the MCP server
-exposes to agents, and exported by VectorCraft's own renderer. The source files are in
+Cada peça abaixo foi feita inteiramente pela API de comandos do VectorCraft, a mesma que o servidor MCP
+expõe aos agentes, e exportada pelo próprio renderizador do VectorCraft. Os arquivos-fonte estão em
 [`examples/`](examples).
 
 <table>
 <tr>
 <td width="50%" valign="top">
-  <img src="docs/images/art-neon-drive.png" alt="Neon Drive synthwave poster: a striped orange sun setting between purple mountains over a glowing pink grid" width="100%">
-  <p align="center"><sub><b>Neon Drive</b>: synthwave poster with glowing type and grid</sub></p>
+  <img src="docs/images/art-neon-drive.png" alt="Pôster synthwave Neon Drive: um sol laranja listrado se pondo entre montanhas roxas sobre uma grade rosa brilhante" width="100%">
+  <p align="center"><sub><b>Neon Drive</b>: pôster synthwave com texto e grade brilhantes</sub></p>
 </td>
 <td width="50%" valign="top">
-  <img src="docs/images/dusk-poster.png" alt="Dusk poster: a gradient sky with stars and birds, a glowing sun behind layered purple mountains and pine trees" width="100%">
-  <p align="center"><sub><b>Dusk</b>: gradient sky, glowing sun, layered mountains</sub></p>
+  <img src="docs/images/dusk-poster.png" alt="Pôster Dusk: céu em gradiente com estrelas e pássaros, um sol brilhante atrás de camadas de montanhas roxas e pinheiros" width="100%">
+  <p align="center"><sub><b>Dusk</b>: céu em gradiente, sol brilhante, montanhas em camadas</sub></p>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
-  <img src="docs/images/art-ribbons.png" alt="Live Blends: three wide ribbons blending yellow to pink and teal to purple, crossing over a dark background" width="100%">
-  <p align="center"><sub><b>Live Blends</b>: 70 steps, smooth colour, editable spines</sub></p>
+  <img src="docs/images/art-ribbons.png" alt="Mesclagens ao vivo: três fitas largas indo do amarelo ao rosa e do verde-azulado ao roxo, cruzando um fundo escuro" width="100%">
+  <p align="center"><sub><b>Mesclagens ao vivo</b>: 70 passos, cor suave, eixos editáveis</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img src="docs/images/art-repeat.png" alt="Radial Repeat mandala: teal petals around a coral center, ringed by yellow dots" width="100%">
-  <p align="center"><sub><b>Radial Repeat</b>: a live mandala</sub></p>
+  <img src="docs/images/art-repeat.png" alt="Mandala com Repetição radial: pétalas verde-azuladas em volta de um centro coral, cercadas por pontos amarelos" width="100%">
+  <p align="center"><sub><b>Repetição radial</b>: uma mandala ao vivo</sub></p>
 </td>
 <td width="50%" valign="top">
-  <img src="docs/images/art-envelope.png" alt="Envelope Distort: rainbow stripes and the word WARP bent into a waving flag" width="100%">
-  <p align="center"><sub><b>Envelope Distort</b>: striped type warped into a flag</sub></p>
+  <img src="docs/images/art-envelope.png" alt="Distorção de Envelope: listras de arco-íris e a palavra WARP curvadas como uma bandeira tremulando" width="100%">
+  <p align="center"><sub><b>Distorção de Envelope</b>: texto listrado deformado em uma bandeira</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img src="docs/images/art-mesh.png" alt="Gradient Mesh: three softly shaded purple, pink and cyan spheres on a dark background" width="100%">
-  <p align="center"><sub><b>Gradient Mesh</b>: shaded spheres</sub></p>
+  <img src="docs/images/art-mesh.png" alt="Malha de Gradiente: três esferas suavemente sombreadas em roxo, rosa e ciano sobre fundo escuro" width="100%">
+  <p align="center"><sub><b>Malha de Gradiente</b>: esferas sombreadas</sub></p>
 </td>
 <td width="50%" valign="top">
-  <img src="docs/images/art-pathfinder.png" alt="Pathfinder: a purple gradient crescent moon and three orange stars on a peach background" width="100%">
-  <p align="center"><sub><b>Pathfinder</b>: a crescent and stars from exact booleans</sub></p>
+  <img src="docs/images/art-pathfinder.png" alt="Pathfinder: uma lua crescente em gradiente roxo e três estrelas laranja sobre fundo pêssego" width="100%">
+  <p align="center"><sub><b>Pathfinder</b>: uma lua crescente e estrelas feitas com operações booleanas exatas</sub></p>
 </td>
 </tr>
 </table>
 
-## Why VectorCraft
+## Por que o VectorCraft
 
-- **Familiar.** Illustrator's layout, tools, menus, panels and shortcuts: the Pen, Direct Selection,
-  Pathfinder, Smart Guides, Appearance, Swatches, Layers and more. You already know how to use it.
-- **Fast.** Multithreaded SIMD rendering off the UI thread. 20,000 shapes render in about 27 ms at
-  full retina resolution while the interface stays at 120 fps.
-- **Robust.** Exact curve booleans (no "cannot perform operation"), unlimited undo via structural
-  sharing, and property-tested file round trips.
-- **Open.** A documented native format (`.vectorcraft`, JSON), first-class SVG, PDF (and
-  PDF-compatible `.ai`) import and export, PNG/JPEG/WebP export, Export for Screens, and SVGZ,
-  templates, GIF, TIFF and BMP on open.
-- **Agent-native.** Every menu item, tool gesture, panel and dialog can be driven over a JSON
-  control channel and an **MCP server**, so Claude and other agents can draw, edit and export the
-  way a person does.
-- **Everywhere.** One codebase for the desktop apps and the same UI in the browser.
+- **Familiar.** Layout, ferramentas, menus, painéis e atalhos do Illustrator: Caneta, Seleção Direta,
+  Pathfinder, Guias Inteligentes, Aparência, Amostras, Camadas e mais. Você já sabe usar.
+- **Rápido.** Renderização SIMD multithread fora da thread da interface. 20.000 formas renderizam em cerca de 27 ms na
+  resolução retina completa, enquanto a interface se mantém a 120 fps.
+- **Robusto.** Operações booleanas exatas em curvas (nada de "não é possível executar a operação"), desfazer ilimitado com
+  compartilhamento estrutural e ida e volta de arquivos testada por propriedades.
+- **Aberto.** Um formato nativo documentado (`.vectorcraft`, JSON), SVG de primeira classe, importação e exportação de PDF (e
+  `.ai` compatível com PDF), exportação PNG/JPEG/WebP, Exportar para Telas, e abertura de SVGZ,
+  modelos, GIF, TIFF e BMP.
+- **Nativo para agentes.** Todo item de menu, gesto de ferramenta, painel e caixa de diálogo pode ser controlado por um
+  canal de controle JSON e por um **servidor MCP**, então o Claude e outros agentes podem desenhar, editar e exportar
+  como uma pessoa faria.
+- **Em todo lugar.** Um único código para os apps desktop e a mesma interface no navegador.
 
-## Quick start
+## Início rápido
 
 ```sh
 git clone https://github.com/storytold/vectorcraft
 cd vectorcraft
 
-cargo run --release -p vectorcraft                          # desktop app
+cargo run --release -p vectorcraft                          # app desktop
 cargo run --release -p vectorcraft -- examples/dusk-poster.vectorcraft
-cargo run --release -p vectorcraft -- --control 7979        # + JSON control channel
-cargo run --release -p vectorcraft-cli -- mcp               # MCP server (stdio)
-cargo run --release -p vectorcraft-cli -- run --in examples/ribbons.vectorcraft --export out.pdf   # headless batch
-cargo run --release -p vectorcraft-cli -- bench examples/neon-drive.vectorcraft                   # render timing
+cargo run --release -p vectorcraft -- --control 7979        # + canal de controle JSON
+cargo run --release -p vectorcraft-cli -- mcp               # servidor MCP (stdio)
+cargo run --release -p vectorcraft-cli -- run --in examples/ribbons.vectorcraft --export out.pdf   # lote sem interface
+cargo run --release -p vectorcraft-cli -- bench examples/neon-drive.vectorcraft                   # tempo de renderização
 cargo xtask bundle                                        # dist/VectorCraft.app (macOS)
-cd apps/vectorcraft-web && trunk build --release            # web build → dist/web
-cargo xtask ci                                            # fmt, clippy, tests, layering, wasm, vendor names
+cd apps/vectorcraft-web && trunk build --release            # build web → dist/web
+cargo xtask ci                                            # fmt, clippy, testes, camadas, wasm, nomes de fornecedores
 ```
 
-Japanese fonts come from [storytold/craft-fonts](https://github.com/storytold/craft-fonts), an optional
-build input (releases always use it): `CRAFT_FONTS_DIR="$PWD/../craft-fonts" cargo run --release -p vectorcraft` (an absolute path).
-Without it, Japanese text uses the installed system fonts. See [`docs/development.md`](docs/development.md#fonts-craft-fonts-optional-build-input).
+As fontes japonesas vêm do [storytold/craft-fonts](https://github.com/storytold/craft-fonts), uma entrada opcional
+de build (as releases sempre usam): `CRAFT_FONTS_DIR="$PWD/../craft-fonts" cargo run --release -p vectorcraft` (um caminho absoluto).
+Sem ele, o texto em japonês usa as fontes instaladas no sistema. Veja [`docs/development.md`](docs/development.md#fonts-craft-fonts-optional-build-input).
 
-On machines with two graphics processors, VectorCraft renders on the power-saving (integrated) one by default on
-Windows and macOS, and on the one the desktop runs on under Linux. To choose, use **Preferences › Performance ›
-Graphics Processor** and restart. If a graphics processor can't show the window, VectorCraft starts again on the
-next one. To pick one when starting the app, set `WGPU_POWER_PREF=high` (or `low`), or `WGPU_ADAPTER_NAME` to part of
-its name, such as `WGPU_ADAPTER_NAME=nvidia` (see [`docs/development.md`](docs/development.md#desktop-graphics-processor)).
+Em máquinas com duas placas de vídeo, o VectorCraft renderiza por padrão na de economia de energia (integrada) no
+Windows e no macOS, e naquela em que o desktop roda no Linux. Para escolher, use **Preferências › Desempenho ›
+Processador Gráfico** e reinicie. Se uma placa de vídeo não conseguir mostrar a janela, o VectorCraft reinicia na
+próxima. Para escolher ao iniciar o app, defina `WGPU_POWER_PREF=high` (ou `low`), ou `WGPU_ADAPTER_NAME` com parte
+do nome dela, como `WGPU_ADAPTER_NAME=nvidia` (veja [`docs/development.md`](docs/development.md#desktop-graphics-processor)).
 
-On native Wayland, winit 0.30 does not deliver dropped files. To open an SVG, use File › Open;
-to place artwork in the current document, copy and paste the file in a file manager. For file
-drag-and-drop, set **Preferences › Performance › Linux Display Server** to **X11 (XWayland)** and restart, or start
-the app with `WAYLAND_DISPLAY= vectorcraft`: the window then opens through XWayland, where drops work
-(see [`docs/development.md`](docs/development.md#linux-wayland-and-x11)).
+No Wayland nativo, o winit 0.30 não entrega arquivos arrastados. Para abrir um SVG, use Arquivo › Abrir;
+para inserir arte no documento atual, copie e cole o arquivo em um gerenciador de arquivos. Para arrastar e soltar
+arquivos, defina **Preferências › Desempenho › Servidor de Exibição Linux** como **X11 (XWayland)** e reinicie, ou inicie
+o app com `WAYLAND_DISPLAY= vectorcraft`: a janela então abre pelo XWayland, onde soltar arquivos funciona
+(veja [`docs/development.md`](docs/development.md#linux-wayland-and-x11)).
 
-On Linux under KDE Plasma 6.3 or later with Wayland, a drawing tablet's pen moves the cursor but VectorCraft doesn't
-respond to it yet (#491). Open the window through XWayland instead, with the same preference or `WAYLAND_DISPLAY= vectorcraft` (see
+No Linux com KDE Plasma 6.3 ou superior no Wayland, a caneta de uma mesa digitalizadora move o cursor, mas o VectorCraft ainda não
+responde a ela (#491). Abra a janela pelo XWayland, com a mesma preferência ou `WAYLAND_DISPLAY= vectorcraft` (veja
 [`docs/development.md`](docs/development.md#linux-wayland-and-x11)).
 
-### Use it from Claude Code and other agents
+### Use pelo Claude Code e outros agentes
 
-Register the MCP server with Claude Code:
+Registre o servidor MCP no Claude Code:
 
 ```sh
 claude mcp add vectorcraft -- /path/to/vectorcraft-cli mcp
 ```
 
-To keep an agent to one project's files, give it folders to read and write (the same flags as PhotoCraft):
+Para limitar um agente aos arquivos de um projeto, informe as pastas que ele pode ler e gravar (as mesmas flags do PhotoCraft):
 
 ```sh
 claude mcp add vectorcraft -- /path/to/vectorcraft-cli mcp --automation-read-root /work/project --automation-write-root /work/project
 ```
 
-The details are in [`docs/mcp.md`](docs/mcp.md) and [`docs/control-protocol.md`](docs/control-protocol.md).
+Os detalhes estão em [`docs/mcp.md`](docs/mcp.md) e [`docs/control-protocol.md`](docs/control-protocol.md).
 
-For the experimental, unsupported 64-bit Windows 7 build, see [Windows 7 instructions](docs/windows7.md).
+Para a build experimental e sem suporte para Windows 7 de 64 bits, veja as [instruções para Windows 7](docs/windows7.md).
 
 ## Status
 
-VectorCraft is under active development. [**ROADMAP.md**](ROADMAP.md) has the stage, the numbers by dimension
-and what's next; [`docs/target-app-parity.md`](docs/target-app-parity.md) the full parity assessment and
-[`docs/gaps.md`](docs/gaps.md) the ranked list of what's missing.
+O VectorCraft está em desenvolvimento ativo. O [**ROADMAP.md**](ROADMAP.md) tem a fase, os números por dimensão
+e os próximos passos; [`docs/target-app-parity.md`](docs/target-app-parity.md), a avaliação completa de paridade; e
+[`docs/gaps.md`](docs/gaps.md), a lista priorizada do que falta.
 
-**Where we are (2026-10-10): alpha.** About 88% of Illustrator 2026's menu items, tools, effects and formats exist
-(92.5% of menu items do something), feature depth is ~75%, and we estimate ~65% "ready for real work" for a mainstream illustrator (~62% against
-all of Illustrator): everyday
-vector illustration is close to usable: drawing and path tools,
-Pathfinder and Shape Builder, paint, gradients, appearance and transparency, type with styles, threading and Hebrew/Arabic bidirectional layout, and
-files (SVG, PDF and PDF-compatible `.ai` with PDF/X, EPS, DXF, EMF/WMF, raster formats, PSD out and PSD/PSB in as their merged image, Print, Package).
-Affinity documents (`.af` from Affinity 3, `.afdesign`, `.afpub` and, by their content, `.afphoto` from Affinity 1 and 2) open
-and place natively: layers, groups, artboards and pages, curves and shapes, fills, gradients and strokes, clipping
-and masks, text and images, with what didn't come in (effects, adjustments, brushes, master pages…) listed in the
-import warning; a file whose native data can't be read opens as its embedded preview, saying why. VectorCraft
-doesn't write Affinity files. Current `.af` validation includes 33 pinned files, native save/reload
-and every-board SVG/PDF/PSD export, with fixes for Affinity 3 artboards, source-backed JPEGs and text runs.
-[Scope and limits](crates/affinity/README.md); [source audit and remaining gaps](docs/affinity-validation.md).
-The interface
-speaks English, German, Japanese, Korean, Vietnamese, Traditional and Simplified Chinese, Spanish, French, Hungarian, Italian, Polish, Russian and Ukrainian (and Czech and Brazilian Portuguese in the menus);
-[localization-parity.md](docs/localization-parity.md) has the details.
-The scores are self-assessed from our code against Illustrator's public documentation;
-[target-app-parity.md](docs/target-app-parity.md#how-this-was-measured-2026-10-10) explains how far to trust them.
+**Onde estamos (10/10/2026): alpha.** Cerca de 88% dos itens de menu, ferramentas, efeitos e formatos do Illustrator 2026 existem
+(92,5% dos itens de menu fazem algo), a profundidade dos recursos é de ~75%, e estimamos ~65% de "pronto para trabalho real" para um ilustrador comum (~62% considerando
+todo o Illustrator): a ilustração vetorial
+do dia a dia está perto de ser usável: ferramentas de desenho e de demarcadores,
+Pathfinder e Construtor de Formas, pintura, gradientes, aparência e transparência, texto com estilos, encadeamento e layout bidirecional para hebraico/árabe, e
+arquivos (SVG, PDF e `.ai` compatível com PDF com PDF/X, `.ai` legado versão 7 mantendo camadas, grupos e texto, EPS, DXF, EMF/WMF, formatos raster, exportação PSD e importação PSD/PSB como imagem mesclada, Imprimir, Empacotar).
+Documentos do Affinity (`.af` do Affinity 3, `.afdesign`, `.afpub` e, pelo conteúdo, `.afphoto` do Affinity 1 e 2) abrem
+e são inseridos nativamente: camadas, grupos, pranchetas e páginas, curvas e formas, preenchimentos, gradientes e traçados, recorte
+e máscaras, texto e imagens, com o que não veio (efeitos, ajustes, pincéis, páginas-mestre…) listado no
+aviso de importação; um arquivo cujos dados nativos não podem ser lidos abre como a prévia incorporada, explicando o motivo. O VectorCraft
+não grava arquivos do Affinity. A validação atual de `.af` inclui 33 arquivos fixados, salvar/recarregar nativo
+e exportação SVG/PDF/PSD de todas as pranchetas, com correções para pranchetas do Affinity 3, JPEGs com origem e trechos de texto.
+[Escopo e limites](crates/affinity/README.md); [auditoria das fontes e lacunas restantes](docs/affinity-validation.md).
+A interface
+está em inglês, alemão, japonês, coreano, vietnamita, chinês tradicional e simplificado, espanhol, francês, húngaro, italiano, polonês, russo e ucraniano (e tcheco e português do Brasil nos menus);
+[localization-parity.md](docs/localization-parity.md) tem os detalhes.
+As notas são autoavaliadas comparando nosso código com a documentação pública do Illustrator;
+[target-app-parity.md](docs/target-app-parity.md#how-this-was-measured-2026-10-10) explica o quanto confiar nelas.
 
-**What's missing:**
-- reliable exchange of Illustrator's own `.ai` files (layer structure in real files; Illustrator's editing data isn't written);
-- an interaction-fidelity pass covering every tool's modifiers and small behaviours;
-- 3D and Materials beyond the initial live Revolve (Extrude & Bevel, Inflate, Rotate, materials);
-- about half of the Photoshop-style raster effects (28 of 57 still missing; Film Grain is available under Artistic) and the Effect Gallery;
-- CJK composition for vertical type (vertical type itself has initial support, with a Japanese interface);
-- scripting, and the rest of Variables (image and graph kinds, dataset import);
-- generative AI features.
+**O que falta:**
+- troca confiável dos próprios arquivos `.ai` do Illustrator (estrutura de camadas em arquivos reais; os dados de edição do Illustrator não são gravados);
+- uma revisão de fidelidade de interação cobrindo os modificadores e pequenos comportamentos de cada ferramenta;
+- 3D e Materiais além da Revolução ao vivo inicial (Extrusão e Chanfro, Inflar, Girar, materiais);
+- cerca de metade dos efeitos raster no estilo Photoshop (28 de 57 ainda faltam; Granulação de Filme está disponível em Artístico) e a Galeria de Efeitos;
+- composição CJK para texto vertical (o texto vertical em si tem suporte inicial, com interface em japonês);
+- scripts, e o restante de Variáveis (tipos imagem e gráfico, importação de conjuntos de dados);
+- recursos de IA generativa.
 
-**Where we're going:** next is the interaction-fidelity pass, `.ai` files from real users and start-up stability,
-alongside the raster-effects package; then type, the Illustrator 2026 additions and 3D. The ranked list is in
+**Para onde vamos:** o próximo passo é a revisão de fidelidade de interação, arquivos `.ai` de usuários reais e estabilidade na inicialização,
+junto com o pacote de efeitos raster; depois texto, as novidades do Illustrator 2026 e 3D. A lista priorizada está em
 [`docs/gaps.md`](docs/gaps.md).
 
 **Workspace:** `crates/{geom, color, doc, pathops, text, effects, three-d, trace, brush, render, svg, pdf, eps, cad, metafile, format, tools, engine, ui-egui, mcp, testkit}`
-and `apps/{vectorcraft, vectorcraft-cli, vectorcraft-web}`. The egui frontend is its own crate, so
-the UI can be swapped without touching the engine.
+e `apps/{vectorcraft, vectorcraft-cli, vectorcraft-web}`. O frontend egui é um crate separado, então
+a interface pode ser trocada sem mexer no motor.
 
-Agent and contributor rules (clean-room, the asset policy, no panics in shipped code, quality gates) are in
+As regras para agentes e colaboradores (clean-room, política de recursos, nenhum panic em código publicado, critérios de qualidade) estão em
 [`AGENTS.md`](AGENTS.md); [`docs/development.md`](docs/development.md#robustness-vectorcraft-never-crashes)
-explains how VectorCraft avoids crashing, and [`docs/releasing.md`](docs/releasing.md) how releases are built,
-signed and published. Every bundled asset is listed with its licence in [`ASSETS.md`](ASSETS.md).
+explica como o VectorCraft evita travar, e [`docs/releasing.md`](docs/releasing.md), como as releases são compiladas,
+assinadas e publicadas. Todos os recursos incluídos estão listados com suas licenças em [`ASSETS.md`](ASSETS.md).
 
 ## Downloads
 
-**New to VectorCraft?** Download it from the [VectorCraft page on getartcraft.com](https://getartcraft.com/apps/vectorcraft). That's the easiest way to install it.
+**Novo no VectorCraft?** Baixe pela [página do VectorCraft no getartcraft.com](https://getartcraft.com/apps/vectorcraft). É o jeito mais fácil de instalar.
 
-**Want a specific build or format?** On GitHub, the [latest release](https://github.com/storytold/vectorcraft/releases/latest) has every build listed below, and [all releases](https://github.com/storytold/vectorcraft/releases) has earlier versions and their notes. `<ver>` in the file names is the version number, and `SHA256SUMS.txt` lists a checksum for every file.
+**Quer uma build ou formato específico?** No GitHub, a [release mais recente](https://github.com/storytold/vectorcraft/releases/latest) tem todas as builds listadas abaixo, e [todas as releases](https://github.com/storytold/vectorcraft/releases) tem as versões anteriores e suas notas. `<ver>` nos nomes dos arquivos é o número da versão, e `SHA256SUMS.txt` lista um checksum para cada arquivo.
 
 ### Windows
 
-| Build | Installer | Portable |
+| Build | Instalador | Portátil |
 |---|---|---|
-| x64 (64-bit Intel/AMD) | `vectorcraft-<ver>-windows-x64.msi` | `vectorcraft-<ver>-windows-x64-portable.zip` |
-| arm64 (Snapdragon and other ARM PCs) | `vectorcraft-<ver>-windows-arm64.msi` | `vectorcraft-<ver>-windows-arm64-portable.zip` |
-| x86 (32-bit) | `vectorcraft-<ver>-windows-x86.msi` | `vectorcraft-<ver>-windows-x86-portable.zip` |
+| x64 (Intel/AMD 64 bits) | `vectorcraft-<ver>-windows-x64.msi` | `vectorcraft-<ver>-windows-x64-portable.zip` |
+| arm64 (Snapdragon e outros PCs ARM) | `vectorcraft-<ver>-windows-arm64.msi` | `vectorcraft-<ver>-windows-arm64-portable.zip` |
+| x86 (32 bits) | `vectorcraft-<ver>-windows-x86.msi` | `vectorcraft-<ver>-windows-x86-portable.zip` |
 
-Installers and executables are code-signed.
+Instaladores e executáveis têm assinatura de código.
 
 ### macOS
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| App, universal (Apple silicon + Intel) | `vectorcraft-<ver>-macos-universal.dmg` | Signed and notarized |
-| Command-line tool, universal | `vectorcraft-cli-<ver>-macos-universal.zip` | Signed and notarized |
+| App, universal (Apple silicon + Intel) | `vectorcraft-<ver>-macos-universal.dmg` | Assinado e notarizado |
+| Ferramenta de linha de comando, universal | `vectorcraft-cli-<ver>-macos-universal.zip` | Assinada e notarizada |
 
 ### Linux
 
-| Format | x86_64 | aarch64 (ARM64) | Notes |
+| Formato | x86_64 | aarch64 (ARM64) | Observações |
 |---|---|---|---|
-| AppImage | `vectorcraft-<ver>-linux-x86_64.AppImage` | `vectorcraft-<ver>-linux-aarch64.AppImage` | Runs anywhere; updates itself with [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (`.zsync` files) |
-| Flatpak | `vectorcraft-<ver>-linux-x86_64.flatpak` | `vectorcraft-<ver>-linux-aarch64.flatpak` | Sandboxed; `flatpak install --user <file>` |
+| AppImage | `vectorcraft-<ver>-linux-x86_64.AppImage` | `vectorcraft-<ver>-linux-aarch64.AppImage` | Roda em qualquer lugar; atualiza-se com o [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (arquivos `.zsync`) |
+| Flatpak | `vectorcraft-<ver>-linux-x86_64.flatpak` | `vectorcraft-<ver>-linux-aarch64.flatpak` | Em sandbox; `flatpak install --user <arquivo>` |
 | Debian/Ubuntu | `vectorcraft-<ver>-linux-x86_64.deb` | `vectorcraft-<ver>-linux-aarch64.deb` | |
 | Fedora/RHEL/openSUSE | `vectorcraft-<ver>-linux-x86_64.rpm` | `vectorcraft-<ver>-linux-aarch64.rpm` | |
-| Tarball | `vectorcraft-<ver>-linux-x86_64.tar.gz` | `vectorcraft-<ver>-linux-aarch64.tar.gz` | Unpack anywhere |
+| Tarball | `vectorcraft-<ver>-linux-x86_64.tar.gz` | `vectorcraft-<ver>-linux-aarch64.tar.gz` | Descompacte onde quiser |
 
 ### FreeBSD
 
-| Build | File |
+| Build | Arquivo |
 |---|---|
 | x86_64 | `vectorcraft-<ver>-freebsd-x86_64.tar.gz` |
 
 ### Web (WebAssembly)
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| Static site | `vectorcraft-web-<ver>.zip` | Runs in a modern browser; host it on any static server |
+| Site estático | `vectorcraft-web-<ver>.zip` | Roda em um navegador moderno; hospede em qualquer servidor estático |
 
-## The Crafting Apps
+## Os Crafting Apps
 
-VectorCraft is one of the **Crafting Apps**: free, open-source creative tools from the
-[ArtCraft](https://getartcraft.com/) team, each written from scratch in Rust and each able to
-stand on its own.
+O VectorCraft é um dos **Crafting Apps**: ferramentas criativas gratuitas e de código aberto da equipe
+[ArtCraft](https://getartcraft.com/), cada uma escrita do zero em Rust e cada uma capaz de
+funcionar sozinha.
 
-| | App | What it's for | Code | Learn more |
+| | App | Para que serve | Código | Saiba mais |
 |:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Image editing: layers, masks, type and real PSD files | [GitHub](https://github.com/storytold/photocraft) | [Website](https://getartcraft.com/apps/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | **Vector illustration · you are here** | [GitHub](https://github.com/storytold/vectorcraft) | [Website](https://getartcraft.com/apps/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Video editing, color and sound | [GitHub](https://github.com/storytold/filmcraft) | [Website](https://getartcraft.com/apps/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Photo library and raw development | [GitHub](https://github.com/storytold/lightcraft) | [Website](https://getartcraft.com/apps/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Reading, organizing and protecting PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Website](https://getartcraft.com/apps/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics and visual effects | [GitHub](https://github.com/storytold/effectcraft) | [Website](https://getartcraft.com/apps/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Page layout and publishing | [GitHub](https://github.com/storytold/designcraft) | [Website](https://getartcraft.com/apps/designcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Edição de imagens: camadas, máscaras, texto e arquivos PSD de verdade | [GitHub](https://github.com/storytold/photocraft) | [Site](https://getartcraft.com/apps/photocraft) |
+| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | **Ilustração vetorial · você está aqui** | [GitHub](https://github.com/storytold/vectorcraft) | [Site](https://getartcraft.com/apps/vectorcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Edição de vídeo, cor e som | [GitHub](https://github.com/storytold/filmcraft) | [Site](https://getartcraft.com/apps/filmcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Biblioteca de fotos e revelação de raw | [GitHub](https://github.com/storytold/lightcraft) | [Site](https://getartcraft.com/apps/lightcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Leitura, organização e proteção de PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Site](https://getartcraft.com/apps/pdfcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics e efeitos visuais | [GitHub](https://github.com/storytold/effectcraft) | [Site](https://getartcraft.com/apps/effectcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Diagramação e publicação | [GitHub](https://github.com/storytold/designcraft) | [Site](https://getartcraft.com/apps/designcraft) |
 
-And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video studio for artists who want real control.
+E o próprio [**ArtCraft**](https://getartcraft.com/), nosso estúdio de imagem e vídeo com IA para artistas que querem controle de verdade.
 
 <br>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
+  <a href="https://discord.gg/artcraft"><img alt="Entre na comunidade ArtCraft no Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
-<h3 align="center">Come make things with us</h3>
+<h3 align="center">Venha criar com a gente</h3>
 
 <p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
+  Nosso Discord é onde artistas de todo tipo se encontram: gente que pinta, fotografa, desenha, edita filmes,
+  faz tipografia, e gente que ainda está descobrindo o que gosta de criar. Mostre o que você está fazendo,
+  peça ajuda, conte o que está quebrado ou o que você gostaria que essas ferramentas fizessem.
+  Qualquer que seja seu meio e há quanto tempo você está nisso, você é bem-vindo aqui.
 </p>
 
 <p align="center">
   <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
   <a href="https://getartcraft.com/">getartcraft.com</a> ·
-  <a href="https://getartcraft.com/apps">The Crafting Apps</a> ·
+  <a href="https://getartcraft.com/apps">Os Crafting Apps</a> ·
   <a href="https://getartcraft.com/apps/vectorcraft">VectorCraft</a>
 </p>
 
-## Star history
+## Histórico de estrelas
 
 [![Star History Chart](https://api.star-history.com/svg?repos=storytold/vectorcraft&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Fvectorcraft&type=date&legend=top-left)
 
-## License and credits
+## Licença e créditos
 
-VectorCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-Copyright (c) 2026 ArtCraft Team and the VectorCraft contributors. Required notices are in [NOTICE](NOTICE).
+O VectorCraft tem licença dupla [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), à sua escolha.
+Copyright (c) 2026 ArtCraft Team e colaboradores do VectorCraft. Os avisos obrigatórios estão em [NOTICE](NOTICE).
 
-Bundled fonts, icons, images and other assets keep their own open licenses; each one is listed
-with its author, source and license in [ASSETS.md](ASSETS.md). Release builds also embed the
-fonts of [craft-fonts](https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md) (Japanese,
-Simplified Chinese and Arabic faces; SIL Open Font License 1.1).
+Fontes, ícones, imagens e outros recursos incluídos mantêm suas próprias licenças abertas; cada um está listado
+com autor, fonte e licença em [ASSETS.md](ASSETS.md). As builds de release também incorporam as
+fontes do [craft-fonts](https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md) (famílias em japonês,
+chinês simplificado e árabe; SIL Open Font License 1.1).
 
-The app icon (an engraved dragon on VectorCraft red, `#e8573f`) is the owner's original artwork; its
-palette and files are in [`assets/app-icon/`](assets/app-icon/README.md).
+O ícone do app (um dragão gravado sobre o vermelho do VectorCraft, `#e8573f`) é arte original do proprietário; sua
+paleta e seus arquivos estão em [`assets/app-icon/`](assets/app-icon/README.md).
 
-The ArtCraft name, wordmark and logos in [`docs/brand/`](docs/brand/) are trademarks of the
-ArtCraft Team and are not covered by this license. They may be used only unmodified, and only as
-part of this repository and VectorCraft, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
-Forks and modified versions must remove them.
+O nome, o logotipo e as marcas ArtCraft em [`docs/brand/`](docs/brand/) são marcas registradas da
+ArtCraft Team e não estão cobertos por esta licença. Só podem ser usados sem modificação, e apenas como
+parte deste repositório e do VectorCraft, conforme [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
+Forks e versões modificadas devem removê-los.
 
-<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects and InDesign are trademarks or registered trademarks of Adobe Inc. in the United States and/or other countries. VectorCraft is an independent, open-source project and is not affiliated with, sponsored by or endorsed by Adobe Inc.; these names are used only to describe the workflows it is compatible with.</sub>
+<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects e InDesign são marcas comerciais ou registradas da Adobe Inc. nos Estados Unidos e/ou em outros países. O VectorCraft é um projeto independente e de código aberto, sem afiliação, patrocínio ou endosso da Adobe Inc.; esses nomes são usados só para descrever os fluxos de trabalho com que ele é compatível.</sub>
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
-  <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
+  <sub>Feito pela equipe e pela comunidade <a href="https://getartcraft.com/">ArtCraft</a>.</sub>
 </p>
