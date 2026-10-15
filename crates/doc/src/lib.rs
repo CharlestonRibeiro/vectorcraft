@@ -269,14 +269,16 @@ impl Unit {
 fn parse_measure(s: &str, default: Unit) -> Option<f64> {
     let s = s.trim();
     // Simple arithmetic on the right (Illustrator fields accept "10+5", "100/2", "3in*2").
-    for op in ['+', '-', '*', '/'] {
+    // `*` and `/` share one precedence level, so they split at the last of either (left to right).
+    for ops in [&['+'][..], &['-'][..], &['*', '/'][..]] {
         // Past the first character, so a leading sign isn't an operator.
         let skip = s.chars().next().map_or(0, char::len_utf8);
-        if let Some(i) = s[skip..].rfind(op).map(|i| i + skip) {
+        if let Some(i) = s[skip..].rfind(ops).map(|i| i + skip) {
             let (l, r) = (&s[..i], &s[i + 1..]);
             if l.trim().is_empty() {
                 continue;
             }
+            let Some(op) = s[i..].chars().next() else { continue };
             return match op {
                 '+' => Some(parse_measure(l, default)? + parse_measure(r, default)?),
                 '-' => Some(parse_measure(l, default)? - parse_measure(r, default)?),
