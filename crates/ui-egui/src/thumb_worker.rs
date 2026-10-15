@@ -173,6 +173,7 @@ mod tests {
         assert!(!s.settled(&ctx, 1, 2, 10.2), "a new revision starts it again");
         assert!(!s.settled(&ctx, 2, 2, 10.25), "so does another document");
         assert!(s.settled(&ctx, 2, 2, 1.0), "a clock that went back doesn't hold it up");
+        assert!(!s.settled(&ctx, 2, 2, f64::NAN), "an unknown elapsed time is still unsettled");
 
         let mut s = Settle::default();
         assert!(!s.settled(&ctx, 1, 1, 0.0));
