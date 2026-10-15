@@ -1,0 +1,53 @@
+# Mantém a main igual à main de storytold/vectorcraft, preservando o README em
+# português e a pasta .github desta cópia.
+name: Sincronizar com o original
+
+on:
+  schedule:
+    - cron: "23 9 * * *"   # todo dia, 06:23 em Brasília / 05:23 em Rondônia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar esta cópia
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Copiar a versão mais recente do original
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/storytold/vectorcraft.git
+          git fetch --no-tags --depth 1 upstream main
+          UPSTREAM_SHA=$(git rev-parse --short upstream/main)
+
+          # Substitui todo o conteúdo pelo do original...
+          git rm -r -q --cached .
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          git checkout upstream/main -- .
+
+          # ...mas mantém o README traduzido e a pasta .github desta cópia
+          rm -rf .github
+          git rm -r -q --cached --ignore-unmatch .github
+          git checkout HEAD -- README.md .github
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Já está atualizado com storytold/vectorcraft@$UPSTREAM_SHA."
+            exit 0
+          fi
+          git commit -q -m "sync: atualiza com storytold/vectorcraft@$UPSTREAM_SHA"
+          git push origin HEAD:main
+          echo "Atualizado com storytold/vectorcraft@$UPSTREAM_SHA."
